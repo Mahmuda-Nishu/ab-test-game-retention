@@ -1,5 +1,5 @@
-# Assignment 4
-## Econ 8310 - Business Forecasting
+# ab-test-game-retention
+## Business Forecasting
 
 This assignment will make use of the bayesian statistical models covered in Lessons 10 to 12. 
 
