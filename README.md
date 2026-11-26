@@ -1,8 +1,6 @@
 # ab-test-game-retention
 ## Business Forecasting
 
-This assignment will make use of the bayesian statistical models covered in Lessons 10 to 12. 
-
 A/B Testing is a critical concept in data science, and for many companies one of the most relevant applications of data-driven decision-making. In order to improve product offerings, marketing campaigns, user interfaces, and many other user-facing interactions, scientists and engineers create experiments to determine the efficacy of proposed changes. Users are then randomly assigned to either the treatment or control group, and their behavior is recorded.
 If the changes that the treatment group is exposed to can be measured to have a benefit in the metric of interest, then those changes are scaled up and rolled out to across all interactions.
 Below is a short video detailing the A/B Testing process, in case you want to learn a bit more:
